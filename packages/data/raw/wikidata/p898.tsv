@@ -178,6 +178,7 @@ Q120794005	en	Mary-marry-merry merger	http://www.wikidata.org/.well-known/genid/
 Q120794005	en	Mary-marry-merry merger	ˈmeː.ɹi ˈmæɹ.i ˈmeɹi ˈmɜː.d͡ʒə	0	0	0
 Q120794005	en	Mary-marry-merry merger	ˈmɛə.ɹi ˈmæɹ.ɪ ˈmɛɹi ˈmɜː.d͡ʒə	0	0	0
 Q120794005	en	Mary-marry-merry merger	ˈmɛɹi ˈmɛɹi ˈmɛɹi ˈmɝ.d͡ʒɚ	0	0	0
+Q1209254	en	Tetrapodomorpha	ˌtɛt͡ʃɹəˌpɑdəˈmoɹfə	0	0	0
 Q12175	en	Manx	ˈmeɪnks	0	1	0
 Q12176	de	Alpha Centauri	ˈalfa ʦɛnˈtaʊ̯ʀi	0	0	0
 Q12176383	en	Iago	aɪˈeɪɡoʊ	0	1	0
@@ -252,7 +253,7 @@ Q1356561	en	Pecos River	ˈpeɪkəs	0	1	0
 Q13570075	en	Bull	bʊl	0	0	0
 Q13570075	fr	Bull	byl	0	0	0
 Q135744	en	Galveston	ˈɡælvɪstən	0	1	0
-Q136308137	es	Álamos	[ˈalamos]	0	1	0
+Q1359	en	Chelicerata	ˌt͡ʃɛlɪˈsɜɹɑtə	0	0	0
 Q136476321	en	Soffel	səˈfɛlʲ	1	0	0
 Q13652	it	Oristano	oriˈstaːno	0	1	0
 Q136551855	en	Zen Eyer	/zɛn ˈaɪər/	1	0	0
@@ -326,7 +327,7 @@ Q157696	en	Sergeant	/ˈsɑɹ.d͡ʒənt/	0	0	0
 Q1584134	en	mound	maʊnd	0	0	0
 Q158467	en	Gwalior	ˈɡwɑːlɪˌɔː	0	1	0
 Q15882094	sv	Sjöberg	ɧøːbɛrj	0	0	0
-Q15897817	en	Chongqing Shi	t͡ʃɑŋ.ˈkiŋ	0	1	0
+Q15897817	en	Chongqing	t͡ʃɑŋ.ˈkiŋ	0	1	0
 Q15897817	zh	重庆主城区	t͡sʰʊŋ˦˨t͡ɕʰin˨˩˧	0	1	0
 Q159260	en	Santa Clara	ˌsæntəˈklærə	0	1	0
 Q15947966	en-us	Copelin	ˈkoʊp.lɪn	0	0	0
@@ -421,6 +422,7 @@ Q1729	de	Erfurt	ˈɛʁfʊʁt	0	1	0
 Q1729	de	Erfurt	ˈʔɛɐ̯.fʊɐ̯t	0	1	0
 Q173292	it	Isola di Capri	ˈkaːpri	0	1	0
 Q1735703	en	Kate O'Toole	ˈɛərwɛn	1	0	0
+Q173626	en-us	Pac-Man	pæk mæn	0	0	0
 Q1738018	en	Keiran Lee	keɪrɑːn liː	1	0	0
 Q17401292	en	Sebdeniaceae	ˌsɛbdɛniːˈeɪsiːeɪ	0	0	0
 Q17401292	en	Sebdeniaceae	ˌsɛbdɛniːˈeɪʃiːeɪ	0	0	0
@@ -527,6 +529,7 @@ Q19600530	en	Black Lives Matter	ˈblæk ˈlaɪvz ˈmæ.təɹ	0	0	0
 Q1974810	en	Bloomfield	ˈbluːm.fiːld	0	1	0
 Q19838661	en	de Saussure	də.soʊˈsur	0	0	0
 Q19867962	en	Bomarton	ˈboʊmərtən	0	1	0
+Q19869019	it	Alvaro	alˈvaːro	0	0	0
 Q19896496	en	Stylopidia	ˌstaɪləˈpɪdɪə	0	0	0
 Q19897862	fr	Nekfeu	nɛkfø	1	0	0
 Q199588	it	Carlo Collodi	ˈkarlo kolˈlɔːdi	1	0	0
@@ -1217,6 +1220,7 @@ Q65097161	fr	Arnaudet	aʁ.noˈde	0	0	0
 Q65097641	en-us	Bareilles	bəˈrɛlɪs	0	0	0
 Q65121381	es	Zobel	[ˈsoβel]	0	0	0
 Q65309058	ja	メ	Japanese me.oɡɡ	0	0	0
+Q655219	en	Doom	dum	0	0	0
 Q65955	en	Devonian	/dəˈvoʊni.ən/	0	0	0
 Q660	en	magnesium	mæɡˈniːziəm	0	0	0
 Q6604	de	Charon	ˈçaːʁɔn	0	0	0
